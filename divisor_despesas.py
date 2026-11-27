@@ -258,6 +258,6 @@ def menu():
             print("Opcao invalida!")
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     iniciar_k()
     menu()
